@@ -42,14 +42,26 @@ Browse the code from each book, and buy the books!
 
 ## 🚀 Featured Projects
 
+### 📖 From the books
+
 | Project | What it is |
 |---------|------------|
-| [java-ring](https://github.com/boaglio/java-ring) | Java Ring, a network of Java YouTubers |
 | [mongodb-casadocodigo](https://github.com/boaglio/mongodb-casadocodigo) | Code for the MongoDB book |
 | [spring-boot-greendogdelivery-casadocodigo](https://github.com/boaglio/spring-boot-greendogdelivery-casadocodigo) | Web application offering REST services with Spring Boot |
 | [spring-boot-propriedades-casadocodigo](https://github.com/boaglio/spring-boot-propriedades-casadocodigo) | Web application that lists the Spring Boot properties |
 | [jenkins-casadocodigo](https://github.com/boaglio/jenkins-casadocodigo) | Code for the Jenkins book |
+| [springai-casadocodigo](https://github.com/boaglio/springai-casadocodigo) | Code for the Spring AI book |
+
+### 💡 Other projects
+
+| Project | What it is |
+|---------|------------|
+| [java-ring](https://github.com/boaglio/java-ring) | Java Ring, a network of Java YouTubers |
 | [analisaFII](https://github.com/boaglio/analisaFII) | Analysis of Brazilian real estate funds (FIIs) |
+| [java-enum-mimetype](https://github.com/boaglio/java-enum-mimetype) | Java enum class of MIME types |
+| [QMSX](https://github.com/boaglio/QMSX) | Qt GUI for the openMSX emulator |
+| [ask-me](https://github.com/boaglio/ask-me) | Tiny offline AI to ask questions about a document |
+| [JPrompter](https://github.com/boaglio/JPrompter) | A teleprompter written in Java |
 
 ---
 
