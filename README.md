@@ -1,9 +1,11 @@
 
 # 👋 Fernando Boaglio
 
-Paulistano, nerd :computer: and Java developer. Author of **4 published books**, JUG leader of [Java Meetup SP](https://linktr.ee/javameetupsp), and YouTuber — hacking, coffee, and *don't give up, skeleton!* :grin:
+Java developer from São Paulo, author of **5 published books**, leader of the [Java Meetup SP](https://linktr.ee/javameetupsp) JUG, and YouTuber at [DevMultitask](https://youtube.com/DevMultitask). Nerd :computer:, hacking, coffee, and *don't give up, skeleton!* :grin:
 
-[![Blog Badge](https://img.shields.io/badge/Blog-boaglio.com-black)](https://boaglio.com)
+:green_book: **New book:** [Spring AI: Construindo aplicações de IA Generativa de ponta a ponta](https://www.casadocodigo.com.br/products/livro-spring-ai)
+
+[![Blog Badge](https://img.shields.io/badge/-Blog-black?style=flat-square)](https://boaglio.com)
 [![X Badge](https://img.shields.io/badge/-X-000000?style=flat-square&logo=x&logoColor=white)](https://x.com/boaglio)
 [![Linkedin Badge](https://img.shields.io/badge/-LinkedIn-blue?style=flat-square&logo=Linkedin&logoColor=white)](https://www.linkedin.com/in/boaglio)
 [![YouTube Badge](https://img.shields.io/badge/-YouTube-FF0000?style=flat-square&logo=youtube&logoColor=white)](https://youtube.com/DevMultitask)
@@ -22,19 +24,32 @@ Paulistano, nerd :computer: and Java developer. Author of **4 published books**,
 
 ## 📚 My Books
 
-Please browse my repositories and buy my books!
+Browse the code from each book, and buy the books!
 
-![My books](./livros.png)
+![Book covers: Spring AI, Spring Boot, Jenkins, MongoDB and Play Framework](./livros.png)
 
-| Book | Repos |
-|------|-------|
-| :green_book: [Spring AI: Construindo aplicações de IA Generativa de ponta a ponta ](https://www.casadocodigo.com.br/products/livro-spring-ai) | [browse Spring AI repos](https://github.com/boaglio?tab=repositories&q=spring-ai) |
-| :blue_book: [Spring Boot: Acelere o desenvolvimento de microsserviços](https://www.casadocodigo.com.br/products/livro-spring-boot) | [browse Spring Boot repos](https://github.com/boaglio?tab=repositories&q=spring) |
-| :closed_book: [Jenkins: Automatize tudo sem complicações](https://www.casadocodigo.com.br/products/livro-jenkins) | [browse Jenkins repos](https://github.com/boaglio?tab=repositories&q=jenkins) |
-| :green_book: [MongoDB: Construa novas aplicações com novas tecnologias](https://www.casadocodigo.com.br/products/livro-mongodb) | [browse MongoDB repos](https://github.com/boaglio?tab=repositories&q=mongo) |
-| :orange_book: [Play Framework: Java para web sem Servlets e com diversão](https://www.casadocodigo.com.br/products/livro-play-framework-java) | [browse Play repos](https://github.com/boaglio?tab=repositories&q=play) |
+| Book | Code |
+|------|------|
+| :green_book: [Spring AI: Construindo aplicações de IA Generativa de ponta a ponta](https://www.casadocodigo.com.br/products/livro-spring-ai) | [springai-casadocodigo](https://github.com/boaglio/springai-casadocodigo) |
+| :blue_book: [Spring Boot: Acelere o desenvolvimento de microsserviços](https://www.casadocodigo.com.br/products/livro-spring-boot) | [spring-boot-greendogdelivery-casadocodigo](https://github.com/boaglio/spring-boot-greendogdelivery-casadocodigo) |
+| :closed_book: [Jenkins: Automatize tudo sem complicações](https://www.casadocodigo.com.br/products/livro-jenkins) | [jenkins-casadocodigo](https://github.com/boaglio/jenkins-casadocodigo) |
+| :green_book: [MongoDB: Construa novas aplicações com novas tecnologias](https://www.casadocodigo.com.br/products/livro-mongodb) | [mongodb-casadocodigo](https://github.com/boaglio/mongodb-casadocodigo) |
+| :orange_book: [Play Framework: Java para web sem Servlets e com diversão](https://www.casadocodigo.com.br/products/livro-play-framework-java) | [play2-casadocodigo](https://github.com/boaglio/play2-casadocodigo) |
 
 :coffee: [browse all my Java repos](https://github.com/boaglio?tab=repositories&q=java)
+
+---
+
+## 🚀 Featured Projects
+
+| Project | What it is |
+|---------|------------|
+| [java-ring](https://github.com/boaglio/java-ring) | Java Ring, a network of Java YouTubers |
+| [mongodb-casadocodigo](https://github.com/boaglio/mongodb-casadocodigo) | Code for the MongoDB book |
+| [spring-boot-greendogdelivery-casadocodigo](https://github.com/boaglio/spring-boot-greendogdelivery-casadocodigo) | Web application offering REST services with Spring Boot |
+| [spring-boot-propriedades-casadocodigo](https://github.com/boaglio/spring-boot-propriedades-casadocodigo) | Web application that lists the Spring Boot properties |
+| [jenkins-casadocodigo](https://github.com/boaglio/jenkins-casadocodigo) | Code for the Jenkins book |
+| [analisaFII](https://github.com/boaglio/analisaFII) | Analysis of Brazilian real estate funds (FIIs) |
 
 ---
 
@@ -43,13 +58,10 @@ Please browse my repositories and buy my books!
 - :microphone: [Canal do YouTube DevMultitask](https://youtube.com/DevMultitask)
 - :coffee: [Java Ring](https://youtube.com/@JavaRing)
 - :coffee: [JUG leader — Java Meetup SP](https://linktr.ee/javameetupsp)
-- :palm_tree: [Link Tree](https://linktr.ee/boaglio)
 
 ---
 
 ## 📊 GitHub Stats
 
-![GitHub stats](https://github-stats-extended.vercel.app/api?username=boaglio&show_icons=true&theme=onedark&include_all_commits=true&count_private=true)
-![Top languages](https://github-stats-extended.vercel.app/api/top-langs/?username=boaglio&layout=compact&theme=onedark&langs_count=8)
-
-[![trophy](https://trophy.benkou.dev/?username=boaglio&theme=onedark)](https://github.com/ryo-ma/github-profile-trophy)
+![Fernando Boaglio's GitHub stats](https://github-stats-extended.vercel.app/api?username=boaglio&show_icons=true&theme=onedark&include_all_commits=true&count_private=true)
+![Fernando Boaglio's most used languages](https://github-stats-extended.vercel.app/api/top-langs/?username=boaglio&layout=compact&theme=onedark&langs_count=8)
