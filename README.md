@@ -59,7 +59,7 @@ Browse the code from each book, and buy the books!
 | [java-ring](https://github.com/boaglio/java-ring) | Java Ring, a network of Java YouTubers |
 | [analisaFII](https://github.com/boaglio/analisaFII) | Analysis of Brazilian real estate funds (FIIs) |
 | [java-enum-mimetype](https://github.com/boaglio/java-enum-mimetype) | Java enum class of MIME types |
-| [QMSX](https://github.com/boaglio/QMSX) | Qt GUI for the openMSX emulator |
+| [wulfquest](https://github.com/boaglio/wulfquest) | Wulf Quest, a clean-room homage in Java to the flip-screen jungle mazes of 1984 |
 | [ask-me](https://github.com/boaglio/ask-me) | Tiny offline AI to ask questions about a document |
 | [JPrompter](https://github.com/boaglio/JPrompter) | A teleprompter written in Java |
 
